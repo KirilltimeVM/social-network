@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+<article class="post-full">
+  <h1>Случайная цитата</h1>
+  <blockquote>{{ quote }}</blockquote>
+  <p>&mdash; {{ author }}</p>
+  <a href="/">← Назад к ленте</a>
+</article>
+{% endblock %}
